@@ -13,7 +13,7 @@
       "name": "testcontainer",
       "source": {
         "source": "url",
-        "url": "https://github.com/appunni-m/cl-testcontainer"
+        "url": "https://github.com/appunni-m/cl-testcontainer.git"
       },
       "description": "Test container management skill for Claude Code - helps with Docker test containers, setup, and testing workflows",
       "version": "1.0.0",
