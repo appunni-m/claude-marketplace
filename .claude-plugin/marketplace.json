@@ -1,0 +1,23 @@
+{
+  "name": "kwik-e-mart",
+  "owner": {
+    "name": "Appunni",
+    "email": "31534711+appunni-m@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Kwik-E-Mart: Claude Code skills and tools available 24/7. Thank you, come again!",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "testcontainer",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/appunni-m/cl-testcontainer"
+      },
+      "description": "Test container management skill for Claude Code - helps with Docker test containers, setup, and testing workflows",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}
